@@ -1,8 +1,6 @@
 import type { ReactNode } from "react"
 import { Line, follow } from "./Line"
 
-const mono = "font-lp-mono uppercase"
-
 function Avatar({ size }: { size: string }) {
   return (
     <span aria-hidden="true" className={`${size} inline-flex shrink-0 items-center justify-center rounded-full bg-[#eeede7] text-[0.75rem] text-[#7a7c84]`}>
@@ -31,14 +29,14 @@ function Panel({ tint, name, platform, badge, caption, children }: {
     <figure data-reveal className={`lp-lift rounded-[1rem] px-[1.25rem] pt-[2.0625rem] pb-[2.125rem] sm:px-[2rem] ${tint}`}>
       <figcaption className="flex items-center justify-between gap-4">
         <span className="h-display text-[1.375rem] leading-[1.875rem] tracking-[-0.045em] text-lp-ink">
-          {name} <span className="serif-i tracking-[-0.02em]">for {platform}.</span>
+          {name} for {platform}.
         </span>
         {badge}
       </figcaption>
       <div style={follow(0)} className="lp-follow mt-[1.625rem] rounded-[0.75rem] border border-[#ededed] bg-lp-paper shadow-[0_0.625rem_1.75rem_-0.625rem_rgba(33,35,44,0.16)]">
         {children}
       </div>
-      <p style={follow(1)} className={`lp-follow ${mono} mt-[1.25rem] text-[0.625rem] leading-[0.8125rem] tracking-[0.24em] text-[#8d8d99]`}>{caption}</p>
+      <p style={follow(1)} className="lp-follow mt-[1.25rem] text-[0.8125rem] text-[#8d8d99]">{caption}</p>
     </figure>
   )
 }
@@ -46,11 +44,10 @@ function Panel({ tint, name, platform, badge, caption, children }: {
 export function MadeForTheRoom() {
   return (
     <section id="room" aria-labelledby="room-heading" className="py-32 xl:py-36">
-      <p data-reveal="fade" className="lp-overline flex items-center gap-3"><span className="num text-lp-muted">(04)</span><span className="rule" aria-hidden="true" />Made for the room</p>
-      <div data-stagger className="mt-[1.75rem] flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+      <div data-stagger className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
         <h2 id="room-heading" data-reveal="lines" className="h-display text-[clamp(2.4rem,5.5vw,4.3rem)] leading-[1.06]">
           <Line>Same idea.</Line>
-          <Line><span className="serif-i text-lp-ink">Different energy.</span></Line>
+          <Line>Different energy.</Line>
         </h2>
         <p data-reveal className="max-w-[15.75rem] text-[0.875rem] leading-[1.6562rem] text-lp-muted lg:-mb-[0.125rem]">
           A LinkedIn post isn&apos;t a stretched-out tweet. An X thread isn&apos;t a chopped-up essay. Your point stays. The delivery adapts. LinkedIn is first. X follows.
@@ -60,7 +57,7 @@ export function MadeForTheRoom() {
       <div data-stagger className="mt-[3rem] grid gap-[1.75rem] lg:grid-cols-2">
         <Panel
           tint="bg-[#e8e6f4]"
-          name="The Authority"
+          name="Folio ¶"
           platform="LinkedIn"
           caption="A strong hook. A real argument. Room to breathe."
           badge={
@@ -96,7 +93,7 @@ export function MadeForTheRoom() {
 
         <Panel
           tint="bg-[#dee6db]"
-          name="The Catalyst"
+          name="Flint ∴"
           platform="X"
           caption="One idea per post. Momentum from the first line."
           badge={
@@ -145,7 +142,7 @@ export function MadeForTheRoom() {
           </div>
         </Panel>
       </div>
-      <p data-reveal="fade" className={`${mono} mt-[0.9375rem] text-right text-[0.625rem] leading-[0.75rem] tracking-[0.1em] text-[#70759e]`}>Illustrative posts and engagement</p>
+      <p data-reveal="fade" className="mt-[0.9375rem] text-right text-[0.8125rem] text-[#70759e]">Illustrative posts and engagement</p>
     </section>
   )
 }

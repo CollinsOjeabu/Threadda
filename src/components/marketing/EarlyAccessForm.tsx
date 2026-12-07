@@ -65,8 +65,8 @@ export function EarlyAccessForm() {
 
   return (
     <form className={`${card} relative`} onSubmit={onSubmit} noValidate>
-      <h3 className="h-display text-[1.25rem] leading-[1.75rem] tracking-[-0.03em]">Get in on the good stuff.</h3>
-      <p className="mt-[0.75rem] text-[0.8125rem] leading-[1rem] text-lp-muted">Small waves. Thoughtful product. You, first.</p>
+      <h3 className="h-display text-[1.25rem] leading-[1.75rem] tracking-[-0.03em]">Join the waitlist</h3>
+      <p className="mt-[0.75rem] text-[0.8125rem] leading-[1rem] text-lp-muted">Leave your email. We&apos;ll invite you when there&apos;s room.</p>
 
       <label htmlFor="ea-email" className="mt-[2rem] block text-[0.75rem] leading-[0.9375rem] font-medium text-lp-ink">Work email</label>
       <input

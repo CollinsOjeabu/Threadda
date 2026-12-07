@@ -25,10 +25,9 @@ export function PointOfView() {
     <section aria-labelledby="pov-heading" className="lp-on-dark relative overflow-hidden bg-lp-blue text-white">
       <Threads />
       <div data-stagger className="relative mx-auto max-w-[80.4375rem] px-6 sm:px-10 pt-[6.625rem] pb-[6.875rem] text-center xl:pt-[7.5rem] xl:pb-[7.75rem]">
-        <p data-reveal="fade" className="lp-overline text-white/60">The threadda point of view</p>
-        <h2 id="pov-heading" data-reveal="lines" className="h-display mt-[2.0625rem] text-[clamp(3rem,8.5vw,6.25rem)] leading-[1.04]">
+        <h2 id="pov-heading" data-reveal="lines" className="h-display text-[clamp(3rem,8.5vw,6.25rem)] leading-[1.04]">
           <Line>Nobody follows you</Line>
-          <Line>for <span className="serif-i tracking-[-0.02em] text-lp-lime">the summary.</span></Line>
+          <Line>for the summary.</Line>
         </h2>
         <p data-reveal className="mt-[1.875rem] text-[0.8125rem] leading-[1.5625rem] text-white/[0.66]">
           They follow you for what you see in it.<br />We help you find that part.

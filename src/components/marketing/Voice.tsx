@@ -25,14 +25,9 @@ export function Voice() {
       <div className="mx-auto max-w-[80.4375rem] px-6 sm:px-10 py-28 xl:py-32">
         <div className="grid items-center gap-16 lg:grid-cols-2 lg:gap-20">
           <div data-stagger>
-            <p data-reveal="fade" className="lp-overline flex items-center gap-3 text-[#96989c]">
-              <span className="num text-[#4d515d]">(03)</span>
-              <span className="rule bg-[#3c3f4d]" aria-hidden="true" />
-              Your voice is the whole point
-            </p>
-            <h2 id="voice-heading" data-reveal="lines" className="h-display mt-[1.9375rem] text-[clamp(2.4rem,5.5vw,4.3rem)] leading-[1.07] text-lp-cream">
+            <h2 id="voice-heading" data-reveal="lines" className="h-display text-[clamp(2.4rem,5.5vw,4.3rem)] leading-[1.07] text-lp-cream">
               <Line>Sound like</Line>
-              <Line><span className="serif-i text-lp-lime">yourself.</span></Line>
+              <Line>yourself.</Line>
               <Line>Not everyone.</Line>
             </h2>
             <p data-reveal className="mt-[1.75rem] max-w-[19.25rem] text-[0.8125rem] leading-[1.5938rem] text-[#96989c]">
@@ -59,7 +54,7 @@ export function Voice() {
           {/* Before / after: generic AI copy tucked behind the draft in your voice */}
           <div data-reveal="trigger" className="mx-auto w-full max-w-[29.1875rem]">
             <div className="lp-card-back mx-auto w-[93.5%] -rotate-[3.8deg] rounded-[0.875rem] border border-[#40444f] bg-[#2d3140] px-[1.5rem] pt-[1.6875rem] pb-[1.875rem]">
-              <p className="font-lp-mono text-[0.625rem] uppercase tracking-[0.16em] text-[#858888]">— Everyone else&apos;s AI</p>
+              <p className="text-[0.8125rem] text-[#858888]">Everyone else&apos;s AI</p>
               <p className="mt-[0.9375rem] text-[0.8125rem] leading-[1.5rem] text-[#8a8c93]">
                 <span className="lp-strike">In today&apos;s fast-paced world, visibility is the key to career growth. Here&apos;s the thing: your work speaks for itself — or does it? Let that sink in.</span>
               </p>
@@ -67,7 +62,7 @@ export function Voice() {
 
             <div className="lp-card-front relative -mt-[0.4375rem] rotate-[2deg] rounded-[1rem] bg-lp-paper px-[1.875rem] pt-[1.75rem] pb-[2rem] text-lp-ink shadow-[0_1.75rem_3.75rem_-0.75rem_rgba(6,9,20,0.6)]">
               <div className="flex items-center justify-between gap-3">
-                <p className="flex items-center gap-[0.5rem] font-lp-mono text-[0.625rem] uppercase tracking-[0.16em] text-[#2f3240]">
+                <p className="flex items-center gap-[0.5rem] text-[0.8125rem] text-[#2f3240]">
                   <Waveform />
                   Unmistakably you
                 </p>
