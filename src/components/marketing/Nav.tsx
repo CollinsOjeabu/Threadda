@@ -20,7 +20,7 @@ export function Nav() {
             href="#early"
             className="lp-hover lp-press group inline-flex items-center gap-2.5 rounded-full border border-lp-ink/15 pl-4 pr-1.5 py-1.5 text-[0.8125rem] font-medium text-lp-ink hover:border-lp-ink/30 transition whitespace-nowrap"
           >
-            Get early access
+            Join the waitlist
             <span aria-hidden="true" className="inline-flex items-center justify-center w-7 h-7 rounded-full bg-lp-ink text-lp-cream text-[0.8125rem]"><span className="lp-turn">↗</span></span>
           </a>
         </div>

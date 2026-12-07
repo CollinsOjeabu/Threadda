@@ -1,8 +1,6 @@
 import { ThreaddaLogo } from "./ThreaddaLogo"
 import { Line } from "./Line"
 
-const mono = "font-lp-mono uppercase"
-
 const COLUMNS = [
   { title: "Explore", links: [["Workspace", "/#product"], ["How it works", "/#how"], ["Voice", "/#voice"]] },
   { title: "A little more", links: [["Platforms", "/#room"], ["Who it’s for", "/#who"], ["FAQ", "/#faq"]] },
@@ -23,7 +21,7 @@ export function Footer() {
         <div data-reveal className="grid grid-cols-[9.9375rem_auto] sm:-mt-[0.3125rem]">
           {COLUMNS.map((col) => (
             <nav key={col.title} aria-label={col.title}>
-              <p className={`${mono} text-[0.625rem] leading-[0.8125rem] tracking-[0.2em] text-lp-muted`}>{col.title}</p>
+              <p className="text-[0.8125rem] leading-[0.8125rem] text-lp-muted">{col.title}</p>
               <ul className="mt-[1.5rem] space-y-[1.3125rem] text-[0.75rem] leading-[0.9375rem] text-lp-muted">
                 {col.links.map(([label, href]) => (
                   <li key={href}><a href={href} className="lp-navlink hover:text-lp-ink">{label}</a></li>
@@ -38,8 +36,11 @@ export function Footer() {
         <Line className="lp-line-loose">threadda<span className="lp-pop ml-[0.03em] inline-block h-[0.102em] w-[0.102em] rounded-full bg-current" /></Line>
       </p>
 
-      <div data-reveal="fade" className={`${mono} mt-[3.5rem] grid gap-3 border-t border-[#dddbd5] pt-[1.5rem] text-[0.625rem] leading-[0.75rem] tracking-[0.12em] text-lp-muted sm:grid-cols-3`}>
-        <p>© 2026 Threadda · <a href="/privacy" className="lp-navlink hover:text-lp-ink">Privacy</a></p>
+      <div data-reveal="fade" className="mt-[3.5rem] grid gap-3 border-t border-[#dddbd5] pt-[1.5rem] text-[0.8125rem] leading-[1rem] text-lp-muted sm:grid-cols-3">
+        <p className="flex flex-wrap gap-x-5">
+          <span>© 2026 Threadda</span>
+          <a href="/privacy" className="lp-navlink hover:text-lp-ink">Privacy</a>
+        </p>
         <p className="sm:text-center">Read deeply. Think freely. Write like yourself.</p>
         <a href="#" className="lp-hover inline-flex items-center gap-[0.5625rem] transition-colors hover:text-lp-ink sm:justify-self-end">
           Back to the beginning

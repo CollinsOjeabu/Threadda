@@ -1,6 +1,5 @@
 import { Nav } from "@/components/marketing/Nav"
 import { Hero } from "@/components/marketing/Hero"
-import { ThreeMoves } from "@/components/marketing/ThreeMoves"
 import { Workbench } from "@/components/marketing/Workbench"
 import { FamiliarFeeling } from "@/components/marketing/FamiliarFeeling"
 import { HowItWorks } from "@/components/marketing/HowItWorks"
@@ -29,7 +28,6 @@ export default function LandingPage() {
         <div className={container}>
           <section aria-labelledby="hero-heading">
             <Hero />
-            <ThreeMoves />
           </section>
           <Workbench />
           <FamiliarFeeling />

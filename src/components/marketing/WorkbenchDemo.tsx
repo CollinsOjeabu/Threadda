@@ -105,7 +105,7 @@ export function WorkbenchDemo() {
               <path d="M5 1v8M1 5h8" />
             </svg>
           </div>
-          <ul className="mt-[0.8125rem] space-y-1.5" aria-label="Sources on the table">
+          <ul className="mt-[0.8125rem] space-y-1.5" aria-label="Sparks on the table">
             {SOURCES.map((s, i) => {
               const on = i === focusIdx
               return (
@@ -139,7 +139,7 @@ export function WorkbenchDemo() {
         {/* ── Thread + angles ── */}
         <div className="flex min-w-0 flex-col">
           {/* Your World on phones: a row of source chips */}
-          <div className="flex gap-1.5 overflow-x-auto border-b border-[#dddbd5] bg-lp-cream px-3 py-2.5 md:hidden" aria-label="Sources on the table" role="group">
+          <div className="flex gap-1.5 overflow-x-auto border-b border-[#dddbd5] bg-lp-cream px-3 py-2.5 md:hidden" aria-label="Sparks on the table" role="group">
             {SOURCES.map((s, i) => {
               const on = i === focusIdx
               return (
@@ -160,9 +160,9 @@ export function WorkbenchDemo() {
           </div>
 
           <div className="border-b border-[#dddbd5] px-4 pt-[1.25rem] pb-[1.1875rem] sm:px-[1.1875rem]" aria-live="polite">
-            <p className={label}>The thread · across {SOURCES.length} sources</p>
+            <p className={label}>The thread across {SOURCES.length} sparks</p>
             <h3 className="mt-[0.5rem] text-[0.9062rem] font-medium leading-5 tracking-[-0.01em] text-lp-ink">{THREAD_TITLE}</h3>
-            <ul className="mt-[0.8125rem] space-y-[0.5rem]" aria-label="Where each source sits in the thread">
+            <ul className="mt-[0.8125rem] space-y-[0.5rem]" aria-label="Where each spark sits in the thread">
               {SOURCES.map((s, i) => {
                 const on = i === focusIdx
                 return (

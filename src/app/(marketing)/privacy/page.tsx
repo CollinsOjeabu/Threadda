@@ -8,7 +8,7 @@ const LAST_UPDATED = "16 November 2026"
 
 export const metadata: Metadata = {
   title: "Privacy — Threadda",
-  description: "What Threadda collects when you join the early access list, why, who processes it, and how to have it deleted.",
+  description: "What Threadda collects when you join the waitlist, why, who processes it, and how to have it deleted.",
   alternates: { canonical: "/privacy" },
   openGraph: { url: "/privacy", title: "Privacy — Threadda" },
 }
@@ -26,7 +26,7 @@ export default function PrivacyPage() {
             <ThreaddaLogo />
           </Link>
           <Link href="/#early" className="lp-navlink text-[0.8125rem] font-medium text-lp-body hover:text-lp-ink">
-            Get early access
+            Join the waitlist
           </Link>
         </div>
       </header>
@@ -35,7 +35,7 @@ export default function PrivacyPage() {
         <p className="font-lp-mono text-[0.625rem] uppercase tracking-[0.2em] text-lp-muted">Last updated {LAST_UPDATED}</p>
         <h1 className="h-display mt-5 text-[clamp(2.2rem,5vw,3.25rem)] leading-[1.08] text-lp-ink">Privacy</h1>
         <p className={p}>
-          This page explains what happens to your information when you join the Threadda early access list. It is
+          This page explains what happens to your information when you join the Threadda waitlist. It is
           short because we collect very little.
         </p>
 
@@ -46,7 +46,7 @@ export default function PrivacyPage() {
         </p>
 
         <h2 className={h2}>What we collect</h2>
-        <p className={p}>When you join the early access list, we store:</p>
+        <p className={p}>When you join the waitlist, we store:</p>
         <ul className="mt-3 list-disc space-y-2 pl-5">
           <li className={li}>your email address</li>
           <li className={li}>which platform you publish on (LinkedIn, X, or both)</li>
@@ -70,7 +70,7 @@ export default function PrivacyPage() {
         <h2 className={h2}>Who processes it</h2>
         <p className={p}>A few services run Threadda on our behalf and handle your information only to do that:</p>
         <ul className="mt-3 list-disc space-y-2 pl-5">
-          <li className={li}><span className="font-medium text-lp-ink">Convex</span>: our database, where the early access list is stored.</li>
+          <li className={li}><span className="font-medium text-lp-ink">Convex</span>: our database, where the waitlist is stored.</li>
           <li className={li}><span className="font-medium text-lp-ink">Vercel</span>: hosts this website. Like any web host, it handles standard request data such as your IP address.</li>
           <li className={li}><span className="font-medium text-lp-ink">Clerk</span>: sends invitations and manages accounts for people we invite. It uses essential cookies to keep you signed in.</li>
         </ul>
@@ -81,7 +81,7 @@ export default function PrivacyPage() {
           You can ask us to remove you from the list, or to show or delete what we hold about you, at any time. Email{" "}
           <span className="font-medium text-lp-ink">{CONTACT_EMAIL}</span> from the address you signed up with and
           we&apos;ll take care of it. Otherwise, we keep your details until you ask us to remove them or we close the
-          early access list.
+          waitlist.
         </p>
 
         <h2 className={h2}>Changes</h2>

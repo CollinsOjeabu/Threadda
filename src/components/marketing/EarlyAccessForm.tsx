@@ -65,8 +65,8 @@ export function EarlyAccessForm() {
 
   return (
     <form className={`${card} relative`} onSubmit={onSubmit} noValidate>
-      <h3 className="h-display text-[1.25rem] leading-[1.75rem] tracking-[-0.03em]">Get in on the good stuff.</h3>
-      <p className="mt-[0.75rem] text-[0.8125rem] leading-[1rem] text-lp-muted">Small waves. Thoughtful product. You, first.</p>
+      <h3 className="h-display text-[1.25rem] leading-[1.75rem] tracking-[-0.03em]">Where should we send your invite?</h3>
+      <p className="mt-[0.75rem] text-[0.8125rem] leading-[1rem] text-lp-muted">Leave your email. We&apos;ll invite you when there&apos;s room.</p>
 
       <label htmlFor="ea-email" className="mt-[2rem] block text-[0.75rem] leading-[0.9375rem] font-medium text-lp-ink">Work email</label>
       <input
@@ -125,7 +125,7 @@ export function EarlyAccessForm() {
         disabled={submitting}
         className="lp-hover lp-press mt-[1.5rem] flex h-[3rem] w-full cursor-pointer items-center justify-between rounded-[0.625rem] bg-lp-blue px-[1.25rem] text-[0.8125rem] font-semibold text-white hover:bg-lp-blue-700 disabled:cursor-not-allowed disabled:opacity-60"
       >
-        {submitting ? "Joining…" : "Request early access"}
+        {submitting ? "Joining…" : "Join the waitlist"}
         <svg aria-hidden="true" viewBox="0 0 10 10" className="lp-nudge-ne h-[0.5625rem] w-[0.5625rem]" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round"><path d="M2 8 8 2M3.5 2H8v4.5" /></svg>
       </button>
 
