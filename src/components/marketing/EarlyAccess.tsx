@@ -15,7 +15,7 @@ export function EarlyAccess() {
               <Line>in your tabs.</Line>
             </h2>
             <p data-reveal className="mt-[1.5625rem] max-w-[17.75rem] text-[0.8125rem] leading-[1.625rem] text-lp-ink/60">
-              Join the early access list — we open in small waves and write once when yours comes up.
+              We open in small waves and write once when yours comes up.
             </p>
             <ul data-reveal className="mt-[1.6875rem] space-y-[0.6875rem] text-[0.75rem] leading-[0.9688rem] text-lp-ink/65">
               {PERKS.map((perk) => (

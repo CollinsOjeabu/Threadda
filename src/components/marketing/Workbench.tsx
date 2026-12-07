@@ -11,7 +11,7 @@ export function Workbench() {
           </h2>
           <a
             href="#early"
-            aria-label="Get early access"
+            aria-label="Join the waitlist"
             className="lp-hover mb-1.5 hidden shrink-0 text-lp-ink/75 transition-colors hover:text-lp-ink sm:block"
           >
             <svg viewBox="0 0 24 24" className="lp-nudge-se h-[1.625rem] w-[1.625rem]" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">
